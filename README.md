@@ -8,7 +8,7 @@
   <img alt="Version" src="https://img.shields.io/badge/version-v0.8.0-ffd23f?style=for-the-badge&labelColor=14152b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-7bdff2?style=for-the-badge&labelColor=14152b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-f25c54?style=for-the-badge&labelColor=14152b&logo=swift&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-116-6bd425?style=for-the-badge&labelColor=14152b">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-122-6bd425?style=for-the-badge&labelColor=14152b">
 </p>
 
 <h3 align="center">A 2010 iPhone classic, rebuilt from scratch in Swift for today's iPhones and iPads.</h3>
@@ -18,11 +18,11 @@
   Shoot the soldier or his chute, save for the next weapon or patch the turret, and climb from Recruit toward General.
 </p>
 
-<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 5 of 8 milestones done"></p>
+<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 8 of 10 milestones done"></p>
 
 | 🎖️ Version | 🧪 Automated tests | ✨ Improvements over the original | 🗺️ Milestones done | 🕹️ Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.0** <sub>(build 8)</sub> | **116** | **40** | **5 / 8** | **8** |
+| **v0.8.0** <sub>(build 8)</sub> | **122** | **42** | **8 / 10** | **12** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -109,7 +109,13 @@ list is kept up to date as new ones are added.
   a soldier.
 - "Time Played" counts time actually playing, not time paused.
 - The Credits button sits in the slot of the removed OpenFeint SOCIAL button, so every original button keeps its
-  place.
+  place. It is now a small "About & Credits" plate in the game's khaki and metal style instead of plain text.
+- **New launch splash:** the original opened on Software Factory's logo alone. The rewrite's splash introduces the
+  fan rebuild and its independent developer, with the repository link. Software Factory stays on the same screen,
+  smaller, as the original game's publisher, with thanks. It is drawn natively, so it works without the original art
+  (Release builds show the publisher's name instead of its logo). Tap to skip.
+- **Home screen on wide phones:** the full-colour illustration runs out past its original edge on the left and
+  then dissolves into the same brushed metal as the right-hand side, so both sides of the menu match.
 
 ### Saving
 
@@ -157,7 +163,9 @@ list is kept up to date as new ones are added.
 | M6: every screen (logo, loading, menu, map select, help, pause, armory, defeat) plus map weather and decorations | Done |
 | M7: saving (wallet, weapons, rank, stats, resumable game) | Done |
 | M8: iPad (taller screens, any window shape, game controllers) | Done; awaiting a check on a real iPad |
-| Performance review (CPU and GPU, iPhone and iPad) | Next |
+| Performance review (CPU and GPU, iPhone and iPad) | Done on simulators; GPU and battery on devices pending |
+| Battle polish: soldier health meters, flame burn tint, crosshair glide on a control switch | Done |
+| New launch splash and home-screen polish | Done |
 | M9: Game Center leaderboards and achievements | Planned |
 | M10: final comparison with the original; art decision (licensed originals or new art) | Planned |
 
