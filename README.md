@@ -1,28 +1,42 @@
-<!-- Generated from a private repository on every push. Edits made here are overwritten. -->
+<!-- Generated from the development repository. Edits made here are overwritten. -->
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Paratroopers: Air Assault, rebuilt. Planes cross a sunset sky while paratroopers drift down toward a lone turret.">
+  <img src="assets/banner.svg" width="100%" alt="Air Assault: a fan rebuild of the 2010 iPhone classic, rebuilt in Swift for iPhone and iPad by Todd Dube">
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.0-ffd23f?style=for-the-badge&labelColor=14152b">
-  <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-7bdff2?style=for-the-badge&labelColor=14152b&logo=apple&logoColor=white">
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-f25c54?style=for-the-badge&labelColor=14152b&logo=swift&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-122-6bd425?style=for-the-badge&labelColor=14152b">
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.0-7a8a3e?style=for-the-badge&labelColor=23261b">
+  <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-122-8d8f82?style=for-the-badge&labelColor=23261b">
 </p>
 
-<h3 align="center">A 2010 iPhone classic, rebuilt from scratch in Swift for today's iPhones and iPads.</h3>
+<p align="center">
+  <img src="assets/gameplay.gif" width="100%" alt="Gameplay: waves of paratroopers drift down under white parachutes while planes cross the sky and the turret fires from its bunker">
+</p>
+
+<h3 align="center">Hold one patch of ground. The sky fills with planes. Parachutes open one after another.</h3>
 
 <p align="center">
-  Hold one patch of ground. The sky fills with planes. Parachutes open one after another.<br>
-  Shoot the soldier or his chute, save for the next weapon or patch the turret, and climb from Recruit toward General.
+  Shoot the soldier or his chute, save for the next weapon or patch the turret, and climb from Recruit toward General.<br>
+  A 2010 iPhone classic that no longer runs on any current iPhone, rebuilt from scratch in Swift.
 </p>
 
 <p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 8 of 10 milestones done"></p>
 
-| 🎖️ Version | 🧪 Automated tests | ✨ Improvements over the original | 🗺️ Milestones done | 🕹️ Commits |
+| 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.0** <sub>(build 8)</sub> | **122** | **42** | **8 / 10** | **12** |
+| **v0.8.0** <sub>(build 8)</sub> | **122** | **42** | **8 / 10** | **13** |
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## 📸 In the field
+
+| | |
+|:---:|:---:|
+| <img src="assets/screens/home.jpg" alt="Main menu: PLAY, RESUME, About and Credits, Achievements, High Scores and Help buttons beside the title art"><br><sub>**Main menu**, widened for modern phones</sub> | <img src="assets/screens/battle.jpg" alt="A wave of paratroopers descending toward the turret"><br><sub>**Wave 1** on the green hills map</sub> |
+| <img src="assets/screens/gameplay.jpg" alt="Battle in progress"><br><sub>**Battle**, full-width HUD</sub> | <img src="assets/screens/help.jpg" alt="Help screen"><br><sub>**Help**, read aloud by VoiceOver</sub> |
+| <img src="assets/screens/splash.jpg" alt="Splash screen crediting the rebuild and the original game"><br><sub>**Splash**, crediting the original</sub> | <img src="assets/screens/credits.jpg" alt="Credits screen"><br><sub>**Credits**, new in the rebuild</sub> |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -183,9 +197,10 @@ work to be credited or used.
 
 ## ❓ About this repository
 
-This is the public showcase and progress log for the rebuild. It holds docs and progress only: the game's code and
-the original game's artwork are not published here, and no original assets will be released without permission.
-The banner and graphics on this page are original artwork made for this page.
+This is the public showcase and progress log for the rebuild. It updates itself from the development repository
+on every check-in. The screenshots and gameplay footage show the rebuild running with the original game's artwork,
+© Software Factory, shown here to credit and celebrate it. The game's code, files and assets are not published, and
+no original assets will be released without permission.
 
 Follow along: ⭐ star or 👀 watch this repo, or see all my projects at **[thedubes.com](https://www.thedubes.com)**.
 
