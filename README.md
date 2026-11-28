@@ -1,0 +1,188 @@
+<!-- Generated from a private repository on every push. Edits made here are overwritten. -->
+
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Paratroopers: Air Assault, rebuilt. Planes cross a sunset sky while paratroopers drift down toward a lone turret.">
+</p>
+
+<p align="center">
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.0-ffd23f?style=for-the-badge&labelColor=14152b">
+  <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-7bdff2?style=for-the-badge&labelColor=14152b&logo=apple&logoColor=white">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-f25c54?style=for-the-badge&labelColor=14152b&logo=swift&logoColor=white">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-116-6bd425?style=for-the-badge&labelColor=14152b">
+</p>
+
+<h3 align="center">A 2010 iPhone classic, rebuilt from scratch in Swift for today's iPhones and iPads.</h3>
+
+<p align="center">
+  Hold one patch of ground. The sky fills with planes. Parachutes open one after another.<br>
+  Shoot the soldier or his chute, save for the next weapon or patch the turret, and climb from Recruit toward General.
+</p>
+
+<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 5 of 8 milestones done"></p>
+
+| 🎖️ Version | 🧪 Automated tests | ✨ Improvements over the original | 🗺️ Milestones done | 🕹️ Commits |
+|:---:|:---:|:---:|:---:|:---:|
+| **v0.8.0** <sub>(build 8)</sub> | **116** | **40** | **5 / 8** | **8** |
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## 🪂 Why I love this game
+
+*By Todd Dube*
+
+Paratroopers: Air Assault is one of the original iPhone games I truly loved. There's something timeless about the
+whole paratrooper idea: you hold one small patch of ground, the sky fills up with planes, and soldiers start drifting
+down. Every wave you're deciding in a split second whether to shoot the man or his parachute, whether to save money
+for the next weapon or spend it on health, and whether you can afford to let that one land.
+
+It was easy to pick up and hard to put down. One more wave always turned into ten. The art had real personality, the
+sounds were punchy, and climbing the ranks from Recruit toward General kept me coming back.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## 🚀 What's new in the rebuild
+
+The goal is the original game, faithfully. These are the small, deliberate improvements made along the way. This
+list is kept up to date as new ones are added.
+
+### Graphics and display
+
+- **Widescreen art for modern phones:** the original was drawn for a 480×320 screen. All 16 full-screen images
+  (three battle maps, six fences, the menus, the loading and help screens, the opening illustration and the logo)
+  have been extended to 704 pixels wide so the game fills a modern iPhone held sideways. The original 480 pixels sit
+  untouched in the middle, and the new side margins were generated from the original art.
+- **A wider title screen:** the main menu's colour illustration now runs out to the left edge of wide phones,
+  fading into a soft sky-to-ground haze instead of grey metal, and the button column moves right into the metal
+  margin, as far as each screen allows.
+- **Full-width battlefield and HUD:** the HUD stretches to the screen edges while staying clear of the rounded
+  corners and the Dynamic Island.
+- **Planes enter from off-screen** instead of appearing at the original screen edges.
+- **Bullet tracers:** faint, short streaks now fly from the cannon to the crosshair. Each main-gun shot gets one,
+  the shotgun throws three small pellets, and the AK47 and machine gun show about one round in four. The original
+  showed only the muzzle flash, because its guns hit instantly. Hits are still instant, so gameplay is unchanged.
+- **Cleaner sprite edges:** sprite-sheet frames are sampled half a pixel inside their cells so neighbouring frames
+  don't bleed in when scaled up.
+- *Planned:* higher-resolution versions of the small sprites (planes, soldiers, effects). They are still the
+  original's low-resolution art for now.
+
+### iPad support (new — the original was iPhone-only)
+
+- **A first-ever iPad version:** both original releases (v1.0.1 and v1.2) were iPhone-only;
+  no iPad build ever existed. The rebuild is one Universal app.
+- **Extra sky for iPad screens:** on 4:3 screens the battlefield grows upward with new sky art generated from each
+  map's own sky, so nothing is cropped or stretched. The HUD moves to the top of the screen.
+- **Any window shape:** portrait and Stage Manager windows work. The battle is letterboxed beyond 4:3, and the menus
+  fill the extra space with the brushed-metal backdrop.
+- **Game controller support:** the left stick aims, A or the right trigger fires, the bumpers switch weapons, X arms
+  an air bomb (A drops it at the crosshair) and Menu pauses. It works on iPhone too.
+- **Pointer and trackpad:** clicks and drags aim and fire like touches.
+
+### Gameplay feel
+
+- **You hit what you see:** the original's hit boxes sat half a sprite below and to the left of each soldier and
+  parachute, so you had to aim under them. Hit boxes now match the drawn soldier, parachute and plane, and missiles
+  aim for the middle of the target.
+- **Parachutes can only be shot once they're visible:** in the original, a parachute could be hit in the split second
+  before it appeared.
+- **Tilt aiming works whichever way you hold the phone:** the original assumed one landscape orientation.
+- **The bomb target can be dragged in every control scheme,** including tilt, where the original ignored the drag.
+- **A dying soldier no longer swallows your shot:** the original let a soldier already dying block hits on the
+  one behind him.
+- The empty-gun click sounds once per trigger press rather than repeating while you hold it.
+- **Edge touches respond immediately:** iOS no longer holds back touches near the screen edges while it checks for
+  system swipes.
+
+### Armory and economy
+
+- Health can't be bought when the turret is already at full health, so money isn't wasted.
+- Ammunition is sold only for weapons you own. Weapons are free once unlocked, so nothing is lost.
+- The air-bomb explosion has a sound; the original's blast was silent.
+- **Engine sounds match the aircraft:** the original gave the propeller-driven Falcon a jet sound and the swept-wing
+  Bomber a propeller sound, and its "jet" loop actually sounded like a propeller. Jets (Fighter, Bomber and your own
+  bomb jet) now use the real jet roar that shipped unused in the original's sound library, and the
+  propeller planes (Falcon, Gunner) use the propeller loop.
+
+### Menus and stats
+
+- Map select remembers your last difficulty as well as your map.
+- "Burned Paratroopers" counts soldiers who died burning; the original added one for every flame tick that touched
+  a soldier.
+- "Time Played" counts time actually playing, not time paused.
+- The Credits button sits in the slot of the removed OpenFeint SOCIAL button, so every original button keeps its
+  place.
+
+### Saving
+
+- **Your game is saved at the start of every wave** and when you leave the app. The original saved only every fifth
+  wave. A resumed game restarts at the beginning of its saved wave.
+- **Purchases are saved immediately** when you leave the armory.
+- Saves use a single versioned file, written atomically in the background. Older saves always load (anything they
+  lack starts fresh), and a save that can't be read, or that came from a newer version, is never overwritten.
+
+### Performance
+
+- HUD numbers reuse their letter sprites instead of rebuilding them on every frame while they count up or down.
+- Bullet tracers reuse a small pool of sprites, and the health and XP bars re-cut their art only when the value
+  changes.
+- The battle stops redrawing under the opaque armory and the pause screen (it redrew the frozen battle 60 times a
+  second).
+- Single-shot muzzle puffs come from a reused pool instead of creating a particle emitter per shot.
+- The main-menu stats ticker redraws at its own 60 Hz instead of 120 Hz on ProMotion phones.
+- **Measured** (optimized build, iPhone 18 Pro and iPad Pro 11-inch simulators, the heaviest scenes including the
+  sandstorm and snow): about 10–15% of one CPU core while playing, 143–194 MB of memory. The game's own code
+  (simulation, renderer, HUD) is under 1% of the main thread; the rest is SpriteKit rendering and audio, and the
+  main thread mostly waits for the next frame. A wave-40 benchmark of the rules engine costs about 3 µs per tick
+  (a frame allows 16,700 µs). GPU and battery measurements need a real device.
+
+### Accessibility and polish
+
+- VoiceOver reads every help page's text (it was baked into the images), and announces locked maps and items, button
+  names and the difficulty level.
+- The original's "Wan't to start a new game?" typo is fixed.
+- The map description box uses the full panel so the longer mission texts fit.
+
+### Removed with the services they belonged to
+
+- The OpenFeint social buttons and the Flurry analytics are gone. Leaderboards and achievements will return through
+  Game Center.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## 🗺️ Mission status
+
+| Milestone | Status |
+|---|---|
+| M0–M3: project setup, core rules, battle simulation, battle graphics | Done |
+| M4 controls, M5 sound, widescreen art | Done |
+| M6: every screen (logo, loading, menu, map select, help, pause, armory, defeat) plus map weather and decorations | Done |
+| M7: saving (wallet, weapons, rank, stats, resumable game) | Done |
+| M8: iPad (taller screens, any window shape, game controllers) | Done; awaiting a check on a real iPad |
+| Performance review (CPU and GPU, iPhone and iPad) | Next |
+| M9: Game Center leaderboards and achievements | Planned |
+| M10: final comparison with the original; art decision (licensed originals or new art) | Planned |
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## 🙏 Thank you, Software Factory
+
+**Paratroopers: Air Assault was created and published by Software Factory in 2010.** Every bit of the game's
+character is theirs: the artwork, the sprites, the music and sound effects, the name, and above all the design.
+This rebuild is a non-commercial tribute to their work.
+
+If you were part of Software Factory, or know how to reach them, please
+[open an issue](../../issues/new). I would love to say thank you directly, and to ask how they'd like their
+work to be credited or used.
+
+## ❓ About this repository
+
+This is the public showcase and progress log for the rebuild. It holds docs and progress only: the game's code and
+the original game's artwork are not published here, and no original assets will be released without permission.
+The banner and graphics on this page are original artwork made for this page.
+
+Follow along: ⭐ star or 👀 watch this repo, or see all my projects at **[thedubes.com](https://www.thedubes.com)**.
+
+---
+
+<sub>"Paratroopers: Air Assault" and all original game content © 2010 Software Factory. All rights reserved by the
+original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Nov 28, 2026. See
+[NOTICE.md](NOTICE.md).</sub>

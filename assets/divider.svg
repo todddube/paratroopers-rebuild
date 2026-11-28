@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" aria-hidden="true">
+  <style>
+    .run { animation: run 6s steps(60) infinite; }
+    @keyframes run { from { transform: translateX(0); } to { transform: translateX(1160px); } }
+    @media (prefers-reduced-motion: reduce) { .run { animation: none; } }
+  </style>
+  <g fill="#ffd23f" opacity="0.5">
+    <rect x="0" y="11" width="1200" height="2"/>
+  </g>
+  <g class="run">
+    <path d="M8 12 Q20 -2 32 12 Z" fill="#f25c54"/>
+    <rect x="8" y="12" width="24" height="2" fill="#14152b"/>
+    <rect x="17" y="16" width="6" height="6" fill="#7bdff2"/>
+  </g>
+</svg>

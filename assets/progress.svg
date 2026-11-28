@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="96" viewBox="0 0 720 96" role="img" aria-label="5 of 8 milestones done, 62 percent">
+  <rect width="720" height="96" fill="#14152b"/>
+  <rect x="4" y="4" width="712" height="88" fill="none" stroke="#ffd23f" stroke-width="4"/>
+  <text x="16" y="34" font-family="'Courier New',monospace" font-weight="700" font-size="18" fill="#ffd23f">MISSION PROGRESS</text>
+  <text x="704" y="34" text-anchor="end" font-family="'Courier New',monospace" font-weight="700" font-size="18" fill="#7bdff2">5/8 · 62% · v0.8.0</text>
+  <rect x="16" y="46" width="80" height="26" fill="#ffd23f"/><rect x="16" y="46" width="80" height="6" fill="#fff3b0"/><rect x="102" y="46" width="80" height="26" fill="#ffd23f"/><rect x="102" y="46" width="80" height="6" fill="#fff3b0"/><rect x="188" y="46" width="80" height="26" fill="#ffd23f"/><rect x="188" y="46" width="80" height="6" fill="#fff3b0"/><rect x="274" y="46" width="80" height="26" fill="#ffd23f"/><rect x="274" y="46" width="80" height="6" fill="#fff3b0"/><rect x="360" y="46" width="80" height="26" fill="#ffd23f"/><rect x="360" y="46" width="80" height="6" fill="#fff3b0"/><rect x="446" y="46" width="80" height="26" fill="#2b2d42"/><rect x="532" y="46" width="80" height="26" fill="#2b2d42"/><rect x="618" y="46" width="80" height="26" fill="#2b2d42"/>
+</svg>
