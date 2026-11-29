@@ -8,7 +8,7 @@
   <img alt="Version" src="https://img.shields.io/badge/version-v0.8.0-7a8a3e?style=for-the-badge&labelColor=23261b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-128-8d8f82?style=for-the-badge&labelColor=23261b">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-130-8d8f82?style=for-the-badge&labelColor=23261b">
 </p>
 
 <p align="center">
@@ -22,11 +22,11 @@
   A 2010 iPhone classic that no longer runs on any current iPhone, rebuilt from scratch in Swift.
 </p>
 
-<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 8 of 10 milestones done"></p>
+<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 9 of 11 milestones done"></p>
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.0** <sub>(build 8)</sub> | **128** | **42** | **8 / 10** | **15** |
+| **v0.8.0** <sub>(build 8)</sub> | **130** | **52** | **9 / 11** | **16** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -85,8 +85,8 @@ list is kept up to date as new ones are added.
   no iPad build ever existed. The rebuild is one Universal app.
 - **Extra sky for iPad screens:** on 4:3 screens the battlefield grows upward with new sky art generated from each
   map's own sky, so nothing is cropped or stretched. The HUD moves to the top of the screen.
-- **Any window shape:** portrait and Stage Manager windows work. The battle is letterboxed beyond 4:3, and the menus
-  fill the extra space with the brushed-metal backdrop.
+- **Any window shape:** portrait and Stage Manager windows work. Beyond 4:3 the menus and the battle sit framed on
+  brushed metal, with a "turn sideways or widen the window" hint below in tall windows.
 - **Game controller support:** the left stick aims, A or the right trigger fires, the bumpers switch weapons, X arms
   an air bomb (A drops it at the crosshair) and Menu pauses. It works on iPhone too.
 - **Pointer and trackpad:** clicks and drags aim and fire like touches.
@@ -98,11 +98,18 @@ list is kept up to date as new ones are added.
   aim for the middle of the target.
 - **Parachutes can only be shot once they're visible:** in the original, a parachute could be hit in the split second
   before it appeared.
-- **Tilt aiming works whichever way you hold the phone:** the original assumed one landscape orientation.
+- **Tilt aiming works whichever way you hold the device,** including an iPad held upright: the original assumed
+  one landscape orientation.
 - **The bomb target can be dragged in every control scheme,** including tilt, where the original ignored the drag.
 - **A dying soldier no longer swallows your shot:** the original let a soldier already dying block hits on the
   one behind him.
 - The empty-gun click sounds once per trigger press rather than repeating while you hold it.
+- **Arming a bomb or changing weapon stops automatic fire;** in the original the new weapon kept firing on its own.
+- **The bomb target follows your finger from the first touch,** and the crosshair returns to your aim once the
+  strike is ordered (the original left it at the bomb point, so the next shots went there).
+- **One missile per target:** repeated taps on a target already locked don't waste missiles, and a missile whose
+  target dies on the way disappears instead of chasing the wreck.
+- **The last missile launch still makes a sound;** the original's last one was silent.
 - **Edge touches respond immediately:** iOS no longer holds back touches near the screen edges while it checks for
   system swipes.
 
@@ -119,6 +126,15 @@ list is kept up to date as new ones are added.
 ### Menus and stats
 
 - Map select remembers your last difficulty as well as your map.
+- **Locked maps are shown in greyscale** so it's clear at a glance which operations are still closed.
+- **The floating "+$" after a kill shows what you actually earned,** including the wave bonus (the original showed
+  the base amount only).
+- **Several achievements at once play one fanfare,** not a burst of overlapping ones; their banners still come one
+  by one in the original order, with "You Just Leveled Up!" last.
+- **The menu's rank line is always up to date,** even after leaving a battle mid-wave.
+- **Every button clicks,** including pause, the in-battle armory, help pages and armory items (the original was
+  silent on some).
+- **The armory says how many bombs a purchase adds,** and shows an unowned weapon's name and description.
 - "Burned Paratroopers" counts soldiers who died burning; the original added one for every flame tick that touched
   a soldier.
 - "Time Played" counts time actually playing, not time paused.
@@ -163,8 +179,8 @@ list is kept up to date as new ones are added.
 
 ### Removed with the services they belonged to
 
-- The OpenFeint social buttons and the Flurry analytics are gone. Leaderboards and achievements will return through
-  Game Center.
+- The OpenFeint social buttons and the Flurry analytics are gone. Leaderboards and achievements return through
+  Game Center: one leaderboard per map with the wave you reached, and all 36 original achievements.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -180,7 +196,8 @@ list is kept up to date as new ones are added.
 | Performance review (CPU and GPU, iPhone and iPad) | Done on simulators; GPU and battery on devices pending |
 | Battle polish: soldier health meters, flame burn tint, crosshair glide on a control switch | Done |
 | New launch splash and home-screen polish | Done |
-| M9: Game Center leaderboards and achievements | Planned |
+| Tilt in any orientation, framed portrait iPad layout | Done |
+| M9: Game Center leaderboards and achievements | Code done; App Store Connect setup pending |
 | M10: final comparison with the original; art decision (licensed originals or new art) | Planned |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
