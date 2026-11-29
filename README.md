@@ -8,7 +8,7 @@
   <img alt="Version" src="https://img.shields.io/badge/version-v0.8.0-7a8a3e?style=for-the-badge&labelColor=23261b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-122-8d8f82?style=for-the-badge&labelColor=23261b">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-128-8d8f82?style=for-the-badge&labelColor=23261b">
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.0** <sub>(build 8)</sub> | **122** | **42** | **8 / 10** | **14** |
+| **v0.8.0** <sub>(build 8)</sub> | **128** | **42** | **8 / 10** | **15** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
