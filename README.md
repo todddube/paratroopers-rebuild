@@ -8,7 +8,7 @@
   <img alt="Version" src="https://img.shields.io/badge/version-v0.8.1-7a8a3e?style=for-the-badge&labelColor=23261b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-133-8d8f82?style=for-the-badge&labelColor=23261b">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-136-8d8f82?style=for-the-badge&labelColor=23261b">
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.1** <sub>(build 9)</sub> | **133** | **53** | **9 / 11** | **17** |
+| **v0.8.1** <sub>(build 9)</sub> | **136** | **53** | **9 / 11** | **18** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -182,7 +182,8 @@ list is kept up to date as new ones are added.
 ### Removed with the services they belonged to
 
 - The OpenFeint social buttons and the Flurry analytics are gone. Leaderboards and achievements return through
-  Game Center: one leaderboard per map with the wave you reached, and all 36 original achievements.
+  Game Center: one leaderboard per map with the wave you reached, and all 36 original achievements. Scores from
+  games played while signed out are posted at the next sign-in.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
