@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.0-7a8a3e?style=for-the-badge&labelColor=23261b">
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.1-7a8a3e?style=for-the-badge&labelColor=23261b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-130-8d8f82?style=for-the-badge&labelColor=23261b">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-133-8d8f82?style=for-the-badge&labelColor=23261b">
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.0** <sub>(build 8)</sub> | **130** | **52** | **9 / 11** | **16** |
+| **v0.8.1** <sub>(build 9)</sub> | **133** | **53** | **9 / 11** | **17** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -110,6 +110,8 @@ list is kept up to date as new ones are added.
 - **One missile per target:** repeated taps on a target already locked don't waste missiles, and a missile whose
   target dies on the way disappears instead of chasing the wreck.
 - **The last missile launch still makes a sound;** the original's last one was silent.
+- **Rewards earned in your last wave are announced when the turret falls,** so you see the rank-up and money banners;
+  the original checked them only as the defeat screen appeared, where they were never seen.
 - **Edge touches respond immediately:** iOS no longer holds back touches near the screen edges while it checks for
   system swipes.
 
@@ -118,10 +120,10 @@ list is kept up to date as new ones are added.
 - Health can't be bought when the turret is already at full health, so money isn't wasted.
 - Ammunition is sold only for weapons you own. Weapons are free once unlocked, so nothing is lost.
 - The air-bomb explosion has a sound; the original's blast was silent.
-- **Engine sounds match the aircraft:** the original gave the propeller-driven Falcon a jet sound and the swept-wing
-  Bomber a propeller sound, and its "jet" loop actually sounded like a propeller. Jets (Fighter, Bomber and your own
-  bomb jet) now use the real jet roar that shipped unused in the original's sound library, and the
-  propeller planes (Falcon, Gunner) use the propeller loop.
+- **Engine sounds match the aircraft:** every jet (Fighter, Falcon, Bomber and your own bomb jet) uses the real jet
+  roar that shipped unused in the original's sound library, instead of the original's mix of a propeller-like
+  "jet" loop and a propeller sound on the swept-wing Bomber. The Gunner, the one plane with a spinning propeller,
+  keeps the propeller loop.
 
 ### Menus and stats
 
