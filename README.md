@@ -26,7 +26,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.0** <sub>(build 8)</sub> | **122** | **42** | **8 / 10** | **13** |
+| **v0.8.0** <sub>(build 8)</sub> | **122** | **42** | **8 / 10** | **14** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -207,5 +207,5 @@ Follow along: ⭐ star or 👀 watch this repo, or see all my projects at **[the
 ---
 
 <sub>"Paratroopers: Air Assault" and all original game content © 2010 Software Factory. All rights reserved by the
-original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Nov 28, 2026. See
+original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Nov 29, 2026. See
 [NOTICE.md](NOTICE.md).</sub>
