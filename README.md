@@ -26,7 +26,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.5** <sub>(build 10)</sub> | **137** | **59** | **10 / 12** | **19** |
+| **v0.8.5** <sub>(build 10)</sub> | **137** | **59** | **10 / 12** | **20** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
