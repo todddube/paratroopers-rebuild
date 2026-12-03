@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.1-7a8a3e?style=for-the-badge&labelColor=23261b">
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.5-7a8a3e?style=for-the-badge&labelColor=23261b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-136-8d8f82?style=for-the-badge&labelColor=23261b">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-137-8d8f82?style=for-the-badge&labelColor=23261b">
 </p>
 
 <p align="center">
@@ -22,11 +22,11 @@
   A 2010 iPhone classic that no longer runs on any current iPhone, rebuilt from scratch in Swift.
 </p>
 
-<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 9 of 11 milestones done"></p>
+<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 10 of 12 milestones done"></p>
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.1** <sub>(build 9)</sub> | **136** | **53** | **9 / 11** | **18** |
+| **v0.8.5** <sub>(build 10)</sub> | **137** | **59** | **10 / 12** | **19** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -37,6 +37,25 @@
 | <img src="assets/screens/home.jpg" alt="Main menu: PLAY, RESUME, About and Credits, Achievements, High Scores and Help buttons beside the title art"><br><sub>**Main menu**, widened for modern phones</sub> | <img src="assets/screens/battle.jpg" alt="A wave of paratroopers descending toward the turret"><br><sub>**Wave 1** on the green hills map</sub> |
 | <img src="assets/screens/gameplay.jpg" alt="Battle in progress"><br><sub>**Battle**, full-width HUD</sub> | <img src="assets/screens/help.jpg" alt="Help screen"><br><sub>**Help**, read aloud by VoiceOver</sub> |
 | <img src="assets/screens/splash.jpg" alt="Splash screen crediting the rebuild and the original game"><br><sub>**Splash**, crediting the original</sub> | <img src="assets/screens/credits.jpg" alt="Credits screen"><br><sub>**Credits**, new in the rebuild</sub> |
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## 🎨 Refreshed art
+
+**The original art comes first.** Every screenshot and clip above shows the game with Software Factory's 2010 art
+exactly as it shipped, and those original files are kept untouched in the development repository.
+
+The 2010 art was drawn for a 480×320 screen and is now shown about four times larger, so the rebuild also carries a
+gently **refreshed** set: **214 images** made from copies of the originals, with richer colour, and
+for the full-screen scenes a light clean-up, mild sharpening and a touch of local contrast. Same artwork, same
+shapes, same sizes, just a little more vivid on today's screens. The game can be built with either set at any
+time. Below, the same moment in the game with each set:
+
+<p align="center"><img src="assets/refreshed/battle.jpg" width="100%" alt="Battle: the original 2010 art on the left, the refreshed art on the right"><br><sub>**Battle**: original 2010 art (left) · refreshed (right)</sub></p>
+
+<p align="center"><img src="assets/refreshed/mainMenu.jpg" width="100%" alt="Main menu: the original 2010 art on the left, the refreshed art on the right"><br><sub>**Main menu**: original 2010 art (left) · refreshed (right)</sub></p>
+
+<p align="center"><img src="assets/refreshed/mapSelect.jpg" width="100%" alt="Map select: the original 2010 art on the left, the refreshed art on the right"><br><sub>**Map select**: original 2010 art (left) · refreshed (right)</sub></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -76,6 +95,23 @@ list is kept up to date as new ones are added.
   showed only the muzzle flash, because its guns hit instantly. Hits are still instant, so gameplay is unchanged.
 - **Cleaner sprite edges:** sprite-sheet frames are sampled half a pixel inside their cells so neighbouring frames
   don't bleed in when scaled up.
+- **Refreshed colour, with the originals preserved (new in 0.8.5):** the 2010 art is now drawn about four times
+  larger than it was made for, and looked a little flat on today's screens. Every coloured image gets a gentle
+  vibrance lift, which raises muted colours more than vivid ones, and the full-screen scenes also get a light
+  clean-up of old compression noise, mild sharpening and a touch of local contrast.
+  It is the same artwork, with the same sizes and the same transparency, just richer. The original art is kept
+  exactly as it shipped: the refreshed images are made from copies, every one is listed in a tracking report, and
+  the game can still be built with the untouched 2010 art.
+  Side-by-side comparisons are regenerated by a script and shown on the showcase page.
+- **A riveted frame that fits rounded screens (new in 0.8.5):** the original's metal frame was painted into each
+  menu image with square corners, for a 2010 iPhone's square screen, so today's rounded corners cut it off and the
+  side rivets ran off the edge on wide phones. The frame is now drawn round the screen itself, in the original's
+  proportions (brushed bevel, black line, highlight), curving with the corners of any iPhone, iPad or window. It keeps
+  the original's rivets on the sides and in the corners, and adds matching rivets along the top and bottom. The iPad's
+  metal surround gets the same frame.
+- **A launch that matches the splash:** the app opens on the splash's dark olive instead of a white flash, and the
+  loading bar now fills smoothly instead of appearing already full (the art loads in milliseconds today, where it
+  took a visible moment on a 2010 iPhone). Screen changes keep the original's white fades.
 - *Planned:* higher-resolution versions of the small sprites (planes, soldiers, effects). They are still the
   original's low-resolution art for now.
 
@@ -174,6 +210,12 @@ list is kept up to date as new ones are added.
 
 ### Accessibility and polish
 
+- **The pause button sits fully on screen** on modern iPhones, under the HUD buttons and clear of the rounded corner
+  and home indicator, with a larger touch area.
+- **VoiceOver names the battle buttons:** "Armory", "Air strike, 3 bombs" and "Change weapon, Main gun" (the turret
+  icon), so they can be found and are covered by automated tests.
+- **Seamless menu music:** the title tune now loops as one continuous sound through the game's audio engine, which
+  also removes an iOS 27 warning about the app freezing while audio starts.
 - VoiceOver reads every help page's text (it was baked into the images), and announces locked maps and items, button
   names and the difficulty level.
 - The original's "Wan't to start a new game?" typo is fixed.
@@ -200,6 +242,7 @@ list is kept up to date as new ones are added.
 | Battle polish: soldier health meters, flame burn tint, crosshair glide on a control switch | Done |
 | New launch splash and home-screen polish | Done |
 | Tilt in any orientation, framed portrait iPad layout | Done |
+| 0.8.5: enhanced colour (originals preserved), pause placement, HUD accessibility, launch polish | Done |
 | M9: Game Center leaderboards and achievements | Code done; App Store Connect setup pending |
 | M10: final comparison with the original; art decision (licensed originals or new art) | Planned |
 
@@ -219,7 +262,8 @@ work to be credited or used.
 
 This is the public showcase and progress log for the rebuild. It updates itself from the development repository
 on every check-in. The screenshots and gameplay footage show the rebuild running with the original game's artwork,
-© Software Factory, shown here to credit and celebrate it. The game's code, files and assets are not published, and
+© Software Factory, shown here to credit and celebrate it; the "Refreshed art" comparisons show the same artwork
+with the rebuild's colour refresh beside it. The game's code, files and assets are not published, and
 no original assets will be released without permission.
 
 Follow along: ⭐ star or 👀 watch this repo, or see all my projects at **[thedubes.com](https://www.thedubes.com)**.
@@ -227,5 +271,5 @@ Follow along: ⭐ star or 👀 watch this repo, or see all my projects at **[the
 ---
 
 <sub>"Paratroopers: Air Assault" and all original game content © 2010 Software Factory. All rights reserved by the
-original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Nov 29, 2026. See
+original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Dec 3, 2026. See
 [NOTICE.md](NOTICE.md).</sub>
