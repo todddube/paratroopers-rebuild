@@ -26,7 +26,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.5** <sub>(build 10)</sub> | **137** | **59** | **10 / 12** | **20** |
+| **v0.8.5** <sub>(build 10)</sub> | **137** | **61** | **10 / 12** | **21** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -214,6 +214,8 @@ list is kept up to date as new ones are added.
   and home indicator, with a larger touch area.
 - **VoiceOver names the battle buttons:** "Armory", "Air strike, 3 bombs" and "Change weapon, Main gun" (the turret
   icon), so they can be found and are covered by automated tests.
+- **Tilt aiming explains itself** when motion access is turned off in Settings, instead of silently doing nothing.
+- **iPad windows:** the score and money stay clear of the window controls when the game runs in a resizable window.
 - **Seamless menu music:** the title tune now loops as one continuous sound through the game's audio engine, which
   also removes an iOS 27 warning about the app freezing while audio starts.
 - VoiceOver reads every help page's text (it was baked into the images), and announces locked maps and items, button
