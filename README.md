@@ -26,7 +26,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.5** <sub>(build 10)</sub> | **137** | **61** | **10 / 12** | **21** |
+| **v0.8.5** <sub>(build 10)</sub> | **137** | **62** | **10 / 12** | **22** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -218,6 +218,7 @@ list is kept up to date as new ones are added.
 - **iPad windows:** the score and money stay clear of the window controls when the game runs in a resizable window.
 - **Seamless menu music:** the title tune now loops as one continuous sound through the game's audio engine, which
   also removes an iOS 27 warning about the app freezing while audio starts.
+- **Sound recovers by itself** if iOS restarts its audio system mid-game, instead of staying silent until relaunch.
 - VoiceOver reads every help page's text (it was baked into the images), and announces locked maps and items, button
   names and the difficulty level.
 - The original's "Wan't to start a new game?" typo is fixed.
@@ -273,5 +274,5 @@ Follow along: ⭐ star or 👀 watch this repo, or see all my projects at **[the
 ---
 
 <sub>"Paratroopers: Air Assault" and all original game content © 2010 Software Factory. All rights reserved by the
-original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Dec 3, 2026. See
+original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Dec 4, 2026. See
 [NOTICE.md](NOTICE.md).</sub>
