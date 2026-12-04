@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.5-7a8a3e?style=for-the-badge&labelColor=23261b">
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.6-7a8a3e?style=for-the-badge&labelColor=23261b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
   <img alt="Tests" src="https://img.shields.io/badge/tests-137-8d8f82?style=for-the-badge&labelColor=23261b">
@@ -22,11 +22,11 @@
   A 2010 iPhone classic that no longer runs on any current iPhone, rebuilt from scratch in Swift.
 </p>
 
-<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 10 of 12 milestones done"></p>
+<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 11 of 13 milestones done"></p>
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.5** <sub>(build 10)</sub> | **137** | **62** | **10 / 12** | **22** |
+| **v0.8.6** <sub>(build 11)</sub> | **137** | **62** | **11 / 13** | **23** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -246,6 +246,7 @@ list is kept up to date as new ones are added.
 | New launch splash and home-screen polish | Done |
 | Tilt in any orientation, framed portrait iPad layout | Done |
 | 0.8.5: enhanced colour (originals preserved), pause placement, HUD accessibility, launch polish | Done |
+| 0.8.6: iOS 27 review, sound restored after a media-services reset | Done; on-device listening check pending |
 | M9: Game Center leaderboards and achievements | Code done; App Store Connect setup pending |
 | M10: final comparison with the original; art decision (licensed originals or new art) | Planned |
 
