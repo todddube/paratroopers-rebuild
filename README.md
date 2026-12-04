@@ -26,7 +26,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.6** <sub>(build 11)</sub> | **137** | **62** | **11 / 13** | **23** |
+| **v0.8.6** <sub>(build 11)</sub> | **137** | **62** | **11 / 13** | **24** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -246,7 +246,7 @@ list is kept up to date as new ones are added.
 | New launch splash and home-screen polish | Done |
 | Tilt in any orientation, framed portrait iPad layout | Done |
 | 0.8.5: enhanced colour (originals preserved), pause placement, HUD accessibility, launch polish | Done |
-| 0.8.6: iOS 27 review, sound restored after a media-services reset | Done; on-device listening check pending |
+| 0.8.6: iOS 27 review, sound restored after a media-services reset | Done |
 | M9: Game Center leaderboards and achievements | Code done; App Store Connect setup pending |
 | M10: final comparison with the original; art decision (licensed originals or new art) | Planned |
 
