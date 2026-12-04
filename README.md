@@ -26,7 +26,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.6** <sub>(build 11)</sub> | **137** | **62** | **11 / 13** | **24** |
+| **v0.8.6** <sub>(build 11)</sub> | **137** | **62** | **11 / 13** | **25** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -240,7 +240,7 @@ list is kept up to date as new ones are added.
 | M4 controls, M5 sound, widescreen art | Done |
 | M6: every screen (logo, loading, menu, map select, help, pause, armory, defeat) plus map weather and decorations | Done |
 | M7: saving (wallet, weapons, rank, stats, resumable game) | Done |
-| M8: iPad (taller screens, any window shape, game controllers) | Done; awaiting a check on a real iPad |
+| M8: iPad (taller screens, any window shape, game controllers) | Done; checked on an iPad mini; physical controller check pending |
 | Performance review (CPU and GPU, iPhone and iPad) | Done on simulators; GPU and battery on devices pending |
 | Battle polish: soldier health meters, flame burn tint, crosshair glide on a control switch | Done |
 | New launch splash and home-screen polish | Done |
