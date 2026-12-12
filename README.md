@@ -9,6 +9,7 @@
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
   <img alt="Tests" src="https://img.shields.io/badge/tests-137-8d8f82?style=for-the-badge&labelColor=23261b">
+  <a href="BACKLOG.md"><img alt="Backlog" src="https://img.shields.io/badge/backlog-15%20open-c9b98a?style=for-the-badge&labelColor=23261b"></a>
 </p>
 
 <p align="center">
@@ -24,9 +25,9 @@
 
 <p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 11 of 13 milestones done"></p>
 
-| 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
-|:---:|:---:|:---:|:---:|:---:|
-| **v0.8.6** <sub>(build 11)</sub> | **137** | **62** | **11 / 13** | **27** |
+| 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 📋 Backlog | 🔧 Commits |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **v0.8.6** <sub>(build 11)</sub> | **137** | **62** | **11 / 13** | **[15 open](BACKLOG.md)** | **28** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -250,7 +251,33 @@ list is kept up to date as new ones are added.
 | M9: Game Center leaderboards and achievements | Code done; App Store Connect setup pending |
 | M10: final comparison with the original; art decision (licensed originals or new art) | Planned |
 
-What's still open, from Game Center setup to hardware checks, is in the **[backlog](BACKLOG.md)**.
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## 📋 What's next
+
+**15 open items** in the **[backlog](BACKLOG.md)**: **9** release blockers · **3** hardware checks · **1** verification gaps · **2** tooling and tests.
+
+**Release blockers**, what stands between the rebuild and TestFlight:
+
+- **Game Center setup in App Store Connect** (M9) · <sub>Owner</sub>
+- **Game Center sandbox test** · <sub>Owner + code</sub>
+- **Art and audio decision** (M10) · <sub>Owner</sub>
+- **App icon for Release** · <sub>Code, after B3</sub>
+- **Privacy manifest** · <sub>Code</sub>
+- **Export compliance** · <sub>Code</sub>
+- **First TestFlight build** · <sub>Owner</sub>
+- **App Store listing** · <sub>Owner</sub>
+- **Final parity QA** (M10) · <sub>Code + owner</sub>
+
+**Hardware checks:** Physical game controller (M8), GPU and battery measurements, iPhone Duo (foldable, iPhone19,4).
+
+**Verification gaps:** Flame hit test.
+
+**Tooling and tests:** Flaky relaunch UI tests under load, Smoke screenshots of portrait iPad.
+
+**Ideas** (not committed to): iCloud sync of the save (progress across iPhone and iPad), Localization beyond English.
+
+➡️ **[Read the full backlog](BACKLOG.md)**
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
