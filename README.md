@@ -26,7 +26,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|
-| **v0.8.6** <sub>(build 11)</sub> | **137** | **62** | **11 / 13** | **25** |
+| **v0.8.6** <sub>(build 11)</sub> | **137** | **62** | **11 / 13** | **27** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -250,6 +250,8 @@ list is kept up to date as new ones are added.
 | M9: Game Center leaderboards and achievements | Code done; App Store Connect setup pending |
 | M10: final comparison with the original; art decision (licensed originals or new art) | Planned |
 
+What's still open, from Game Center setup to hardware checks, is in the **[backlog](BACKLOG.md)**.
+
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## 🙏 Thank you, Software Factory
@@ -275,5 +277,5 @@ Follow along: ⭐ star or 👀 watch this repo, or see all my projects at **[the
 ---
 
 <sub>"Paratroopers: Air Assault" and all original game content © 2010 Software Factory. All rights reserved by the
-original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Dec 4, 2026. See
+original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Dec 12, 2026. See
 [NOTICE.md](NOTICE.md).</sub>
