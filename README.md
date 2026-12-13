@@ -8,8 +8,8 @@
   <img alt="Version" src="https://img.shields.io/badge/version-v0.8.8-7a8a3e?style=for-the-badge&labelColor=23261b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-137-8d8f82?style=for-the-badge&labelColor=23261b">
-  <a href="BACKLOG.md"><img alt="Backlog" src="https://img.shields.io/badge/backlog-27%20open-c9b98a?style=for-the-badge&labelColor=23261b"></a>
+  <img alt="Tests" src="https://img.shields.io/badge/tests-138-8d8f82?style=for-the-badge&labelColor=23261b">
+  <a href="BACKLOG.md"><img alt="Backlog" src="https://img.shields.io/badge/backlog-14%20open-c9b98a?style=for-the-badge&labelColor=23261b"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 📋 Backlog | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **v0.8.8** <sub>(build 13)</sub> | **137** | **63** | **12 / 14** | **[27 open](BACKLOG.md)** | **30** |
+| **v0.8.8** <sub>(build 13)</sub> | **138** | **67** | **12 / 14** | **[14 open](BACKLOG.md)** | **31** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -142,6 +142,9 @@ list is kept up to date as new ones are added.
   one behind him.
 - The empty-gun click sounds once per trigger press rather than repeating while you hold it.
 - **Arming a bomb or changing weapon stops automatic fire;** in the original the new weapon kept firing on its own.
+  The two-finger swipe that changes control scheme stops it too (the original kept firing until a finger lifted).
+- **Two fingers landing at the same moment both count:** the original noticed only one of them, so the two-finger
+  swipe could fail when both fingers touched down together.
 - **The bomb target follows your finger from the first touch,** and the crosshair returns to your aim once the
   strike is ordered (the original left it at the bomb point, so the next shots went there).
 - **One missile per target:** repeated taps on a target already locked don't waste missiles, and a missile whose
@@ -149,6 +152,8 @@ list is kept up to date as new ones are added.
 - **The last missile launch still makes a sound;** the original's last one was silent.
 - **Rewards earned in your last wave are announced when the turret falls,** so you see the rank-up and money banners;
   the original checked them only as the defeat screen appeared, where they were never seen.
+- **Rewards owed from an abandoned game are announced after the countdown:** like the original, a new game first
+  pays any ranks and unlocks the last game reached; the rebuild shows their banners once the countdown ends.
 - **The screen stays on during a battle:** the original kept the device from auto-locking the whole time the app was
   open. The rebuild does this only while a battle is on screen, so a battle played with tilt aiming never locks, and
   a menu left open still lets the device sleep.
@@ -175,6 +180,10 @@ list is kept up to date as new ones are added.
 - **Several achievements at once play one fanfare,** not a burst of overlapping ones; their banners still come one
   by one in the original order, with "You Just Leveled Up!" last.
 - **The menu's rank line is always up to date,** even after leaving a battle mid-wave.
+- **Pausing, leaving the armory and resuming a paused battle fade** (0.2 s, 0.5 s and the usual white fade); in the
+  original they cut instantly.
+- **The difficulty levels are named Easy, Medium and Hard** (VoiceOver reads them); the original's slider had no
+  names.
 - **Every button clicks,** including pause, the in-battle armory, help pages and armory items (the original was
   silent on some).
 - **The armory says how many bombs a purchase adds,** and shows an unowned weapon's name and description.
@@ -260,7 +269,7 @@ list is kept up to date as new ones are added.
 
 ## 📋 What's next
 
-**27 open items**, plus 1 parked, in the **[backlog](BACKLOG.md)**.
+**14 open items**, plus 2 parked, in the **[backlog](BACKLOG.md)**.
 
 ### Release blockers
 
@@ -272,9 +281,7 @@ What stands between the rebuild and a TestFlight build.
 | B2 | Game Center sandbox test | Device | Blocked by B1 |
 | B3 | Art and audio decision | Decision | Open |
 | B4 | App icon for Release builds | Code | Blocked by B3 |
-| B5 | Privacy manifest | Code | Open |
-| B6 | Export compliance declaration | Code | Open |
-| B7 | First TestFlight build | Apple developer account | Blocked by B1–B6 |
+| B7 | First TestFlight build | Apple developer account | Blocked by B1–B4 |
 | B8 | App Store listing | Apple developer account | Open |
 | B9 | Final comparison with the original | Device | Open |
 
@@ -282,8 +289,7 @@ What stands between the rebuild and a TestFlight build.
 
 | Area | Items |
 |---|---|
-| Hardware checks | Physical game controller · GPU and battery measurements · iPhone Duo unfolded display <sub>(parked)</sub> |
-| Parity differences | Pay rewards when a new game starts · Rank recalculated from the lifetime score at launch · Control-scheme swipe and continuous fire · Second finger landing in the same touch · Instant transitions: resume, armory exit, pause screen · Armory ammunition row starts with the bomb · Buy popup details · Map list row height · Defeat transition look · One set of difficulty names |
+| Hardware checks | GPU and battery measurements · Physical game controller <sub>(parked)</sub> · iPhone Duo unfolded display <sub>(parked)</sub> |
 | Verification | Flame weapon hit area · Collapsing canopy hittable after landing · Next wave while paused · When the menu shows "Time Played" |
 | Tooling and tests | UI test reliability under parallel runs · Landscape iPad screenshots in the automated run |
 

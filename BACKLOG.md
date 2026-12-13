@@ -19,9 +19,7 @@ What stands between the rebuild and a TestFlight build.
 | B2 | Game Center sandbox test | Device | Blocked by B1 |
 | B3 | Art and audio decision | Decision | Open |
 | B4 | App icon for Release builds | Code | Blocked by B3 |
-| B5 | Privacy manifest | Code | Open |
-| B6 | Export compliance declaration | Code | Open |
-| B7 | First TestFlight build | Apple developer account | Blocked by B1–B6 |
+| B7 | First TestFlight build | Apple developer account | Blocked by B1–B4 |
 | B8 | App Store listing | Apple developer account | Open |
 | B9 | Final comparison with the original | Device | Open |
 
@@ -29,26 +27,9 @@ What stands between the rebuild and a TestFlight build.
 
 | ID | Item | Needs | Status |
 |---|---|---|---|
-| H1 | Physical game controller | Device | Open |
 | H2 | GPU and battery measurements | Device | Open |
+| H1 | Physical game controller | Device | Parked |
 | H3 | iPhone Duo unfolded display | Device | Parked |
-
-## Parity differences
-
-Small differences from the original found in the parity review of 2026-12-13, none in the game's numbers.
-
-| ID | Item | Needs | Status |
-|---|---|---|---|
-| P1 | Pay rewards when a new game starts | Code | Open |
-| P2 | Rank recalculated from the lifetime score at launch | Code | Open |
-| P3 | Control-scheme swipe and continuous fire | Decision | Open |
-| P4 | Second finger landing in the same touch | Code | Open |
-| P5 | Instant transitions: resume, armory exit, pause screen | Decision | Open |
-| P6 | Armory ammunition row starts with the bomb | Code | Open |
-| P7 | Buy popup details | Code | Open |
-| P8 | Map list row height | Code | Open |
-| P9 | Defeat transition look | Code | Open |
-| P10 | One set of difficulty names | Decision | Open |
 
 ## Verification
 
