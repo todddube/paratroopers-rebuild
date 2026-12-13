@@ -8,7 +8,7 @@
   <img alt="Version" src="https://img.shields.io/badge/version-v0.8.8-7a8a3e?style=for-the-badge&labelColor=23261b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-138-8d8f82?style=for-the-badge&labelColor=23261b">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-139-8d8f82?style=for-the-badge&labelColor=23261b">
   <a href="BACKLOG.md"><img alt="Backlog" src="https://img.shields.io/badge/backlog-14%20open-c9b98a?style=for-the-badge&labelColor=23261b"></a>
 </p>
 
@@ -27,7 +27,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 📋 Backlog | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **v0.8.8** <sub>(build 13)</sub> | **138** | **67** | **12 / 14** | **[14 open](BACKLOG.md)** | **31** |
+| **v0.8.8** <sub>(build 13)</sub> | **139** | **67** | **12 / 14** | **[14 open](BACKLOG.md)** | **32** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -165,10 +165,9 @@ list is kept up to date as new ones are added.
 - Health can't be bought when the turret is already at full health, so money isn't wasted.
 - Ammunition is sold only for weapons you own. Weapons are free once unlocked, so nothing is lost.
 - The air-bomb explosion has a sound; the original's blast was silent.
-- **Engine sounds match the aircraft:** every jet (Fighter, Falcon, Bomber and your own bomb jet) uses the real jet
-  roar that shipped unused in the original's sound library, instead of the original's mix of a propeller-like
-  "jet" loop and a propeller sound on the swept-wing Bomber. The Gunner, the one plane with a spinning propeller,
-  keeps the propeller loop.
+- **Engine sounds match the aircraft:** the jets (Fighter, Bomber and your own bomb jet) have a new jet roar made
+  for the rebuild, and the propeller planes (Falcon and Gunner) use the propeller loop. The original mixed them up:
+  its "jet" loop sounded like a propeller and the swept-wing Bomber had a propeller sound.
 
 ### Menus and stats
 
