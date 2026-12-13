@@ -2,45 +2,59 @@
 
 # Backlog
 
-What's left before the rebuild can ship, and what's parked. Updated with every development push; the
-details behind each item stay in the development repository.
+The work that remains before the Air Assault rebuild can ship, and what is parked for later. This page is
+regenerated with every development update; the technical notes behind each item stay in the development
+repository.
+
+**Needs** shows what an item waits on: the Apple developer account, a physical device, a decision, or only
+code. **Status** is Open, Blocked (by another item) or Parked.
 
 ## Release blockers
 
-| # | Item | Owner? |
-|---|---|---|
-| B1 | **Game Center setup in App Store Connect** (M9) | Owner |
-| B2 | **Game Center sandbox test** | Owner + code |
-| B3 | **Art and audio decision** (M10) | Owner |
-| B4 | **App icon for Release** | Code, after B3 |
-| B5 | **Privacy manifest** | Code |
-| B6 | **Export compliance** | Code |
-| B7 | **First TestFlight build** | Owner |
-| B8 | **App Store listing** | Owner |
-| B9 | **Final parity QA** (M10) | Code + owner |
+What stands between the rebuild and a TestFlight build.
+
+| ID | Item | Needs | Status |
+|---|---|---|---|
+| B1 | Game Center setup in App Store Connect | Apple developer account | Open |
+| B2 | Game Center sandbox test | Device | Blocked by B1 |
+| B3 | Art and audio decision | Decision | Open |
+| B4 | App icon for Release builds | Code | Blocked by B3 |
+| B5 | Privacy manifest | Code | Open |
+| B6 | Export compliance declaration | Code | Open |
+| B7 | First TestFlight build | Apple developer account | Blocked by B1–B6 |
+| B8 | App Store listing | Apple developer account | Open |
+| B9 | Final comparison with the original | Device | Open |
 
 ## Hardware checks
 
-| # | Item | Owner? |
-|---|---|---|
-| H1 | **Physical game controller** (M8) | Owner |
-| H2 | **GPU and battery measurements** | Owner + code |
-| H3 | **iPhone Duo (foldable, iPhone19,4)** | Later |
+| ID | Item | Needs | Status |
+|---|---|---|---|
+| H1 | Physical game controller | Device | Open |
+| H2 | GPU and battery measurements | Device | Open |
+| H3 | iPhone Duo unfolded display | Device | Parked |
 
-## Verification gaps
+## Verification
 
-| # | Item |
-|---|---|
-| V1 | Flame hit test |
+Behaviour to compare against the original in play.
+
+| ID | Item | Needs | Status |
+|---|---|---|---|
+| V1 | Flame weapon hit area | Device | Open |
 
 ## Tooling and tests
 
-| # | Item |
-|---|---|
-| T1 | Flaky relaunch UI tests under load |
-| T2 | Smoke screenshots of portrait iPad |
+| ID | Item | Needs | Status |
+|---|---|---|---|
+| T1 | UI test reliability under parallel runs | Code | Open |
+| T2 | Landscape iPad screenshots in the automated run | Code | Open |
 
 ## Ideas
 
-- iCloud sync of the save (progress across iPhone and iPad).
-- Localization beyond English.
+Not committed to.
+
+- iCloud sync of saved progress across iPhone and iPad
+- Localization beyond English
+
+---
+
+<sub>Back to the [showcase](README.md).</sub>
