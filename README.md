@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.7-7a8a3e?style=for-the-badge&labelColor=23261b">
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.8-7a8a3e?style=for-the-badge&labelColor=23261b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
   <img alt="Tests" src="https://img.shields.io/badge/tests-137-8d8f82?style=for-the-badge&labelColor=23261b">
-  <a href="BACKLOG.md"><img alt="Backlog" src="https://img.shields.io/badge/backlog-14%20open-c9b98a?style=for-the-badge&labelColor=23261b"></a>
+  <a href="BACKLOG.md"><img alt="Backlog" src="https://img.shields.io/badge/backlog-27%20open-c9b98a?style=for-the-badge&labelColor=23261b"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 📋 Backlog | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **v0.8.7** <sub>(build 12)</sub> | **137** | **62** | **12 / 14** | **[14 open](BACKLOG.md)** | **29** |
+| **v0.8.8** <sub>(build 13)</sub> | **137** | **63** | **12 / 14** | **[27 open](BACKLOG.md)** | **30** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -149,6 +149,9 @@ list is kept up to date as new ones are added.
 - **The last missile launch still makes a sound;** the original's last one was silent.
 - **Rewards earned in your last wave are announced when the turret falls,** so you see the rank-up and money banners;
   the original checked them only as the defeat screen appeared, where they were never seen.
+- **The screen stays on during a battle:** the original kept the device from auto-locking the whole time the app was
+  open. The rebuild does this only while a battle is on screen, so a battle played with tilt aiming never locks, and
+  a menu left open still lets the device sleep.
 - **Edge touches respond immediately:** iOS no longer holds back touches near the screen edges while it checks for
   system swipes.
 
@@ -164,7 +167,8 @@ list is kept up to date as new ones are added.
 
 ### Menus and stats
 
-- Map select remembers your last difficulty as well as your map.
+- Map select remembers your last map and difficulty, even across launches (the original remembered the map only
+  until the app was closed, and always reset the difficulty).
 - **Locked maps are shown in greyscale** so it's clear at a glance which operations are still closed.
 - **The floating "+$" after a kill shows what you actually earned,** including the wave bonus (the original showed
   the base amount only).
@@ -256,7 +260,7 @@ list is kept up to date as new ones are added.
 
 ## 📋 What's next
 
-**14 open items**, plus 1 parked, in the **[backlog](BACKLOG.md)**.
+**27 open items**, plus 1 parked, in the **[backlog](BACKLOG.md)**.
 
 ### Release blockers
 
@@ -279,7 +283,8 @@ What stands between the rebuild and a TestFlight build.
 | Area | Items |
 |---|---|
 | Hardware checks | Physical game controller · GPU and battery measurements · iPhone Duo unfolded display <sub>(parked)</sub> |
-| Verification | Flame weapon hit area |
+| Parity differences | Pay rewards when a new game starts · Rank recalculated from the lifetime score at launch · Control-scheme swipe and continuous fire · Second finger landing in the same touch · Instant transitions: resume, armory exit, pause screen · Armory ammunition row starts with the bomb · Buy popup details · Map list row height · Defeat transition look · One set of difficulty names |
+| Verification | Flame weapon hit area · Collapsing canopy hittable after landing · Next wave while paused · When the menu shows "Time Played" |
 | Tooling and tests | UI test reliability under parallel runs · Landscape iPad screenshots in the automated run |
 
 **Ideas** (not committed to): iCloud sync of saved progress across iPhone and iPad; localization beyond English.
