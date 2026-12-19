@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.8-7a8a3e?style=for-the-badge&labelColor=23261b">
+  <img alt="Version" src="https://img.shields.io/badge/version-v0.8.9-7a8a3e?style=for-the-badge&labelColor=23261b">
   <img alt="Platform" src="https://img.shields.io/badge/iPhone%20%2B%20iPad-iOS%2027-c9b98a?style=for-the-badge&labelColor=23261b&logo=apple&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-SpriteKit%20%2B%20SwiftUI-c8332b?style=for-the-badge&labelColor=23261b&logo=swift&logoColor=white">
   <img alt="Tests" src="https://img.shields.io/badge/tests-139-8d8f82?style=for-the-badge&labelColor=23261b">
-  <a href="BACKLOG.md"><img alt="Backlog" src="https://img.shields.io/badge/backlog-14%20open-c9b98a?style=for-the-badge&labelColor=23261b"></a>
+  <a href="BACKLOG.md"><img alt="Backlog" src="https://img.shields.io/badge/backlog-13%20open-c9b98a?style=for-the-badge&labelColor=23261b"></a>
 </p>
 
 <p align="center">
@@ -23,11 +23,13 @@
   A 2010 iPhone classic that no longer runs on any current iPhone, rebuilt from scratch in Swift.
 </p>
 
-<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 12 of 14 milestones done"></p>
+<p align="center"><b><a href="STORY.md">⏱️ The real story: 23 days since we started, about 14 hours of work →</a></b></p>
+
+<p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 13 of 15 milestones done"></p>
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 📋 Backlog | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **v0.8.8** <sub>(build 13)</sub> | **139** | **67** | **12 / 14** | **[14 open](BACKLOG.md)** | **33** |
+| **v0.8.9** <sub>(build 14)</sub> | **139** | **67** | **13 / 15** | **[13 open](BACKLOG.md)** | **36** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -194,7 +196,7 @@ list is kept up to date as new ones are added.
 - **New launch splash:** the original opened on Software Factory's logo alone. The rewrite's splash introduces the
   fan rebuild and its independent developer, with the repository link. Software Factory stays on the same screen,
   smaller, as the original game's publisher, with thanks. It is drawn natively, so it works without the original art
-  (Release builds show the publisher's name instead of its logo). Tap to skip.
+  (a build without the original art shows the publisher's name instead of its logo). Tap to skip.
 - **Home screen on wide phones:** the full-colour illustration runs out past its original edge on the left and
   then dissolves into the same brushed metal as the right-hand side, so both sides of the menu match.
 
@@ -261,6 +263,7 @@ list is kept up to date as new ones are added.
 | **Release 0.8.5** · Enhanced colour (originals preserved), pause placement, HUD accessibility, launch polish | Done |
 | **Release 0.8.6** · iOS 27 review, sound restored after a media-services reset | Done |
 | **Release 0.8.7** · Public backlog, showcase polish, simulator coverage for new iPhones | Done |
+| **Release 0.8.9** · Release builds include the original assets (owner's decision); parity review fixes since 0.8.8 | Done |
 | **M9** · Game Center leaderboards and achievements | Code done. App Store Connect setup pending |
 | **M10** · Final comparison with the original and the art decision (licensed originals or new art) | Planned |
 
@@ -268,7 +271,7 @@ list is kept up to date as new ones are added.
 
 ## 📋 What's next
 
-**14 open items**, plus 2 parked, in the **[backlog](BACKLOG.md)**.
+**13 open items**, plus 2 parked, in the **[backlog](BACKLOG.md)**.
 
 ### Release blockers
 
@@ -278,9 +281,8 @@ What stands between the rebuild and a TestFlight build.
 |---|---|---|---|
 | B1 | Game Center setup in App Store Connect | Apple developer account | Open |
 | B2 | Game Center sandbox test | Device | Blocked by B1 |
-| B3 | Art and audio decision | Decision | Open |
-| B4 | App icon for Release builds | Code | Blocked by B3 |
-| B7 | First TestFlight build | Apple developer account | Blocked by B1–B4 |
+| B3 | Rights to ship the original art and audio | Decision | Open |
+| B7 | First TestFlight build | Apple developer account | Blocked by B1, B2, B3 |
 | B8 | App Store listing | Apple developer account | Open |
 | B9 | Final comparison with the original | Device | Open |
 
@@ -308,18 +310,26 @@ If you were part of Software Factory, or know how to reach them, please
 [open an issue](../../issues/new). I would love to say thank you directly, and to ask how they'd like their
 work to be credited or used.
 
+## 🗂️ How it was originally done
+
+Not an attempt to take anything: a way to show **how the original game was made**. The sprites, backgrounds, sound
+effects, music and fonts from version 1.2 are kept in **[original-assets](original-assets/README.md)**, credited to
+Software Factory, shared for study and history only, with no commercial use, no claim of ownership, and a promise to
+change or remove anything on the rights holders' request.
+
 ## ❓ About this repository
 
 This is the public showcase and progress log for the rebuild. It updates itself from the development repository
 on every check-in. The screenshots and gameplay footage show the rebuild running with the original game's artwork,
 © Software Factory, shown here to credit and celebrate it; the "Refreshed art" comparisons show the same artwork
-with the rebuild's colour refresh beside it. The game's code, files and assets are not published, and
-no original assets will be released without permission.
+with the rebuild's colour refresh beside it. The game's code and the rebuild's source are not published. The original art, audio and fonts are shared as a credited
+historical record in **[original-assets](original-assets/README.md)**, not for reuse, and gladly removed or changed at
+the rights holders' request.
 
 Follow along: ⭐ star or 👀 watch this repo, or see all my projects at **[thedubes.com](https://www.thedubes.com)**.
 
 ---
 
 <sub>"Paratroopers: Air Assault" and all original game content © 2010 Software Factory. All rights reserved by the
-original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Dec 13, 2026. See
+original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Dec 19, 2026. See
 [NOTICE.md](NOTICE.md).</sub>
