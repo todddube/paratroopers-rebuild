@@ -29,7 +29,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 📋 Backlog | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **v0.8.9** <sub>(build 14)</sub> | **139** | **67** | **13 / 15** | **[13 open](BACKLOG.md)** | **36** |
+| **v0.8.9** <sub>(build 14)</sub> | **139** | **67** | **13 / 15** | **[13 open](BACKLOG.md)** | **37** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
