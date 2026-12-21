@@ -1,9 +1,9 @@
-# The real story: 24 days, about 14 hours
+# The real story: 25 days, about 14 hours
 
 > A fan rebuild of "Paratroopers: Air Assault" by Todd Dube, made together with Claude, Anthropic's AI coding partner.
 > Based on "Paratroopers: Air Assault" © 2010 Software Factory. All rights reserved by the original publisher.
 
-**The work started on November 27, 2026. That is 24 days ago, counting that first day.** In that time the rebuild went
+**The work started on November 27, 2026. That is 25 days ago, counting that first day.** In that time the rebuild went
 from two old app files and no source code to a game running on a real iPhone and a real iPad.
 
 ## The numbers
@@ -11,7 +11,7 @@ from two old app files and no source code to a game running on a real iPhone and
 | | |
 |---|---|
 | Started | November 27, 2026 |
-| Days since we started | **24** |
+| Days since we started | **25** |
 | Days with any work done | **9** |
 | Active time, you and Claude together | **about 14 hours** (13.6, measured) |
 | Sessions with Claude | 10 |
