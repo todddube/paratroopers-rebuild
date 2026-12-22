@@ -28,6 +28,7 @@ What stands between the rebuild and a TestFlight build.
 | ID | Item | Priority | Needs | Status |
 |---|---|---|---|---|
 | H2 | GPU and battery measurements | P1 | Device | Open |
+| H4 | High-resolution art | P1 | Device | Open |
 | H1 | Physical game controller | P3 | Device | Parked |
 | H3 | iPhone Duo unfolded display | P3 | Device | Parked |
 
