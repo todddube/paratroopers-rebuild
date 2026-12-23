@@ -23,7 +23,7 @@
   A 2010 iPhone classic that no longer runs on any current iPhone, rebuilt from scratch in Swift.
 </p>
 
-<p align="center"><b><a href="STORY.md">⏱️ The real story: 26 days since we started, about 14 hours of work →</a></b></p>
+<p align="center"><b><a href="STORY.md">⏱️ The real story: 27 days since we started, about 14 hours of work →</a></b></p>
 
 <p align="center"><img src="assets/progress.svg" width="100%" alt="Mission progress: 13 of 15 milestones done"></p>
 
@@ -349,5 +349,5 @@ Follow along: ⭐ star or 👀 watch this repo, or see all my projects at **[the
 ---
 
 <sub>"Paratroopers: Air Assault" and all original game content © 2010 Software Factory. All rights reserved by the
-original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Dec 22, 2026. See
+original publisher. Rebuild by Todd Dube ([@todddube](https://github.com/todddube)). Updated Dec 23, 2026. See
 [NOTICE.md](NOTICE.md).</sub>
