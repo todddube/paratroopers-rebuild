@@ -29,7 +29,7 @@
 
 | 🎖️ Version | 🧪 Automated tests | ⭐ Improvements over the original | 🗺️ Milestones | 📋 Backlog | 🔧 Commits |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **v0.9.10** <sub>(build 14)</sub> | **139** | **68** | **14 / 16** | **[14 open](BACKLOG.md)** | **42** |
+| **v0.9.10** <sub>(build 14)</sub> | **139** | **69** | **14 / 16** | **[14 open](BACKLOG.md)** | **43** |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -123,7 +123,11 @@ list is kept up to date as new ones are added.
   same, only sharper: every size, position and animation frame is the original's. Sprite sheets are upscaled frame by
   frame so frames never blend, small art such as bullets and missile tips gets its own gentler model, and every result
   is then checked against the original: tone, glow and transparency are matched, the chain-link fences keep their
-  mesh, and the seams in the widened backdrops are repaired. 228 images, with the 2010 art kept as the fallback. The before, during and after gallery has click-to-enlarge thumbnails.
+  mesh, clouds and soft glows stay soft (a plain upscale, since the network painted streaks and hard rings into them), and the seams in the widened backdrops are repaired. 228 images, with the 2010 art kept as the fallback. The before, during and after gallery has click-to-enlarge thumbnails.
+- **Wave sounds (Unreleased):** the 2010 game changed waves in silence. Now a bright bell arpeggio plays when every
+  trooper of a wave is in, and two low brass stabs play as the next wave and its "Wave n" banner begin. Both are
+  original sounds synthesized for this rewrite, so they ship in Release builds
+  too; they are muted on pause like the other battle sounds.
 - **A riveted frame that fits rounded screens (new in 0.8.5):** the original's metal frame was painted into each
   menu image with square corners, for a 2010 iPhone's square screen, so today's rounded corners cut it off and the
   side rivets ran off the edge on wide phones. The frame is now drawn round the screen itself, in the original's
